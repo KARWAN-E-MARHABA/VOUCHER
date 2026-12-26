@@ -6,50 +6,50 @@
 <title>Karwan e Marhaba — Voucher Studio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <style>
-:root{--green:#1a5c52;--green-mid:#22756a;--green-light:#d6ece9;--gold:#b8860b;--gold-light:#f5e9c8;--ink:#1a1a1a;--ink-2:#444;--ink-3:#777;--bg:#e8efed;--paper:#fff;--border:#dde6e4;--font-head:'Playfair Display',serif;--font-ui:'Inter',sans-serif;--font-ar:'Amiri',serif}
+:root{--green:#1f5c53;--green-mid:#2c7a6e;--green-soft:#eef5f3;--green-soft2:#f6faf8;--gold:#b08a2e;--ink:#242424;--ink-2:#555;--ink-3:#8a9693;--bg:#e9efed;--paper:#fdfcf9;--border:#e6e2d8;--border-soft:#efece3;--font-head:'Playfair Display',serif;--font-ui:'Poppins',sans-serif;--font-ar:'Amiri',serif}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{font-family:var(--font-ui);background:var(--bg);color:var(--ink);font-size:14px}
-.topbar{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;background:var(--green);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.topbar{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 24px;background:var(--green);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18)}
 .topbar-brand{display:flex;align-items:center;gap:10px}
 .topbar-brand svg{width:28px;height:28px;opacity:.9}
 .topbar-title{font-family:var(--font-head);font-size:1.15rem;font-weight:700;letter-spacing:.01em}
-.topbar-sub{font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-top:1px}
+.topbar-sub{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;opacity:.75;margin-top:1px}
 .topbar-btns{display:flex;gap:8px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-ui);font-size:.78rem;font-weight:600;padding:8px 14px;border-radius:6px;border:none;cursor:pointer;transition:all .15s}
 .btn svg{width:14px;height:14px}
 .btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
 .btn-outline:hover{background:rgba(255,255,255,.12);border-color:#fff}
 .btn-white{background:#fff;color:var(--green)}
-.btn-white:hover{background:var(--green-light)}
+.btn-white:hover{background:var(--green-soft)}
 .btn-gold{background:var(--gold);color:#fff}
-.btn-gold:hover{background:#a07309}
-.workspace{display:grid;grid-template-columns:420px 1fr;height:calc(100vh - 56px)}
-.editor{background:var(--paper);border-right:1px solid var(--border);overflow-y:auto}
+.btn-gold:hover{background:#96741f}
+.workspace{display:grid;grid-template-columns:430px 1fr;height:calc(100vh - 56px)}
+.editor{background:#fff;border-right:1px solid var(--border);overflow-y:auto}
 .editor-inner{padding:20px 20px 60px}
-.section{padding:16px 0 20px;border-bottom:1px solid var(--border)}
+.section{padding:16px 0 20px;border-bottom:1px solid var(--border-soft)}
 .section:last-child{border-bottom:none}
-.sec-title{display:flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--green);margin-bottom:14px}
+.sec-title{display:flex;align-items:center;gap:8px;font-size:.74rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--green);margin-bottom:14px}
+.sec-title .ic{width:16px;height:16px;flex-shrink:0;color:var(--gold)}
 .sec-title::before{content:'';width:3px;height:14px;background:var(--gold);border-radius:2px;flex-shrink:0}
 .field{display:flex;flex-direction:column;gap:4px;margin-bottom:10px}
-.field label{font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}
-.field input,.field select,.field textarea{border:1px solid var(--border);border-radius:5px;padding:8px 10px;font-size:.88rem;font-family:var(--font-ui);color:var(--ink);background:#f9fbfb;outline:none;transition:border-color .15s,box-shadow .15s}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green-mid);background:#fff;box-shadow:0 0 0 3px rgba(34,117,106,.1)}
-.field .hint{font-size:.68rem;color:var(--ink-3);font-style:italic}
+.field label{font-size:.66rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3)}
+.field input,.field select,.field textarea{border:1px solid var(--border);border-radius:6px;padding:8px 10px;font-size:.86rem;font-family:var(--font-ui);color:var(--ink);background:#fcfcfa;outline:none;transition:border-color .15s,box-shadow .15s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green-mid);background:#fff;box-shadow:0 0 0 3px rgba(44,122,110,.1)}
+.field .hint{font-size:.66rem;color:var(--ink-3);font-style:italic}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
 .logo-upload-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:2px}
-.logo-fname{font-size:.7rem;color:var(--ink-3);font-style:italic}
-.hotel-card{background:#f5f9f8;border:1px solid var(--border);border-radius:8px;padding:12px;margin-bottom:12px}
+.logo-fname{font-size:.68rem;color:var(--ink-3);font-style:italic}
+.hotel-card{background:var(--green-soft2);border:1px solid var(--border);border-radius:8px;padding:12px;margin-bottom:12px}
 .hotel-entry{background:#fff;border:1px solid var(--border);border-radius:8px;padding:10px;margin-bottom:10px}
 .hotel-entry:last-child{margin-bottom:0}
 .hotel-entry-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
-.hotel-entry-head input{flex:1;border:1px solid var(--border);border-radius:5px;padding:7px 9px;font-size:.85rem;font-family:var(--font-ui);background:#f9fbfb;outline:none;font-weight:600}
+.hotel-entry-head input{flex:1;border:1px solid var(--border);border-radius:5px;padding:7px 9px;font-size:.85rem;font-family:var(--font-ui);background:#fcfcfa;outline:none;font-weight:600}
 .hotel-entry-head input:focus{border-color:var(--green-mid);background:#fff}
-.hotel-remove-btn{background:none;border:1px solid var(--border);border-radius:5px;padding:6px 9px;font-size:.68rem;color:#b03030;cursor:pointer;font-weight:600;white-space:nowrap;flex-shrink:0}
+.hotel-remove-btn{background:none;border:1px solid var(--border);border-radius:5px;padding:6px 9px;font-size:.66rem;color:#b03030;cursor:pointer;font-weight:600;white-space:nowrap;flex-shrink:0}
 .hotel-remove-btn:hover{background:#fce8e8;border-color:#e0a0a0}
 .toggle-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .toggle-label{font-size:.72rem;font-weight:600;color:var(--ink-2)}
@@ -59,155 +59,151 @@ body{font-family:var(--font-ui);background:var(--bg);color:var(--ink);font-size:
 .toggle-slider::before{content:'';position:absolute;height:14px;width:14px;left:3px;bottom:3px;background:white;border-radius:50%;transition:.3s}
 input:checked+.toggle-slider{background:var(--green)}
 input:checked+.toggle-slider::before{transform:translateX(18px)}
-.booking-head-mak{display:grid;grid-template-columns:1.4fr 1fr 1fr .6fr 1.2fr .5fr .5fr .7fr 22px;gap:5px;font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);padding:0 4px 5px}
+.booking-head-mak{display:grid;grid-template-columns:1.4fr 1fr 1fr .6fr 1.2fr .5fr .5fr .7fr 22px;gap:5px;font-size:.58rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);padding:0 4px 5px}
 .rows-list{display:flex;flex-direction:column;gap:7px}
 .row-card-mak{display:grid;grid-template-columns:1.4fr 1fr 1fr .6fr 1.2fr .5fr .5fr .7fr 22px;gap:5px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:6px;padding:7px 5px}
-.row-card-mak input,.row-card-mak select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0}
+.row-card-mak input,.row-card-mak select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0;font-family:var(--font-ui)}
 .row-card-mak input:focus,.row-card-mak select:focus{border-color:var(--green-mid)}
 .row-del{background:none;border:none;cursor:pointer;color:var(--ink-3);width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .15s}
 .row-del:hover{background:#fce8e8;color:#b03030}
 .row-del svg{width:12px;height:12px}
-/* Transport rows */
 .transport-row{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 22px;gap:5px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:6px;padding:7px 5px;margin-bottom:6px}
-.transport-row input,.transport-row select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0}
-.transport-head{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 22px;gap:5px;font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);padding:0 4px 5px}
-/* Flight rows */
+.transport-row input,.transport-row select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0;font-family:var(--font-ui)}
+.transport-head{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 22px;gap:5px;font-size:.58rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);padding:0 4px 5px}
 .flight-row{display:grid;grid-template-columns:.8fr .7fr .8fr .7fr .7fr 22px;gap:5px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:6px;padding:7px 5px;margin-bottom:6px}
-.flight-row input,.flight-row select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0;font-family:monospace}
-.flight-head{display:grid;grid-template-columns:.8fr .7fr .8fr .7fr .7fr 22px;gap:5px;font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);padding:0 4px 5px}
-/* Passengers */
+.flight-row input,.flight-row select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0;font-family:var(--font-ui)}
+.flight-head{display:grid;grid-template-columns:.8fr .7fr .8fr .7fr .7fr 22px;gap:5px;font-size:.58rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);padding:0 4px 5px}
 .pax-row{background:#fff;border:1px solid var(--border);border-radius:6px;padding:8px;margin-bottom:8px}
 .pax-row-top{display:grid;grid-template-columns:2fr 1.5fr 1fr 22px;gap:6px;align-items:center;margin-bottom:0}
-.pax-row-top input,.pax-row-top select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0}
-.pax-head{display:grid;grid-template-columns:2fr 1.5fr 1fr 22px;gap:6px;font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);padding:0 4px 5px}
+.pax-row-top input,.pax-row-top select{width:100%;border:1px solid var(--border);border-radius:4px;padding:5px;font-size:.76rem;background:#fff;outline:none;min-width:0;font-family:var(--font-ui)}
+.pax-head{display:grid;grid-template-columns:2fr 1.5fr 1fr 22px;gap:6px;font-size:.58rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3);padding:0 4px 5px}
 .terms-list{display:flex;flex-direction:column;gap:7px}
-.term-card{display:flex;gap:7px;align-items:flex-start;background:#f5f9f8;border:1px solid var(--border);border-radius:6px;padding:7px}
-.term-card textarea{flex:1;resize:vertical;border:1px solid var(--border);border-radius:4px;padding:6px 8px;font-size:.82rem;font-family:var(--font-ui);background:#fff;outline:none;min-height:36px}
+.term-card{display:flex;gap:7px;align-items:flex-start;background:var(--green-soft2);border:1px solid var(--border);border-radius:6px;padding:7px}
+.term-card textarea{flex:1;resize:vertical;border:1px solid var(--border);border-radius:4px;padding:6px 8px;font-size:.8rem;font-family:var(--font-ui);background:#fff;outline:none;min-height:36px}
 .term-card textarea:focus{border-color:var(--green-mid)}
-.btn-add{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;font-size:.76rem;font-weight:600;color:var(--green);background:transparent;border:1.5px dashed var(--border);border-radius:6px;padding:7px;cursor:pointer;transition:all .15s;font-family:var(--font-ui)}
-.btn-add:hover{background:var(--green-light);border-color:var(--green-mid)}
+.btn-add{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:9px;font-size:.74rem;font-weight:600;color:var(--green);background:transparent;border:1.5px dashed var(--border);border-radius:6px;padding:7px;cursor:pointer;transition:all .15s;font-family:var(--font-ui)}
+.btn-add:hover{background:var(--green-soft);border-color:var(--green-mid)}
 .btn-add svg{width:13px;height:13px}
-.preview{background:#dce6e4;overflow-y:auto;padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:24px}
-.preview-label{font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6b8c87;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.8);padding:5px 14px;border-radius:20px}
+.city-sec-card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:10px;margin-bottom:10px;position:relative}
+.city-sec-bar{display:flex;align-items:center;gap:6px;margin-bottom:8px}
+.city-sec-badge{display:inline-flex;align-items:center;gap:5px;font-size:.66rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;padding:4px 10px;border-radius:10px}
+.city-sec-badge .ic{width:13px;height:13px}
+.city-sec-badge.makkah{background:#e6f2ef;color:#1f5c53}
+.city-sec-badge.madinah{background:#f9f1dd;color:#7a5a12}
+.city-sec-actions{margin-left:auto;display:flex;gap:4px}
+.city-sec-actions button{background:none;border:1px solid var(--border);border-radius:5px;width:26px;height:26px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink-2);font-size:.8rem;line-height:1}
+.city-sec-actions button svg{width:13px;height:13px}
+.city-sec-actions button:hover{background:var(--green-soft);border-color:var(--green-mid)}
+.city-sec-actions button.rm:hover{background:#fce8e8;border-color:#e0a0a0;color:#b03030}
+.preview{background:#dde6e3;overflow-y:auto;padding:28px 24px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.preview-label{font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6b8c87;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.8);padding:5px 14px;border-radius:20px}
 
-/* ===== VOUCHER STYLES ===== */
-.voucher{width:794px;background:var(--paper);box-shadow:0 8px 40px rgba(0,0,0,.18);padding:36px 44px 50px;position:relative;font-family:var(--font-ui);flex-shrink:0}
-.v-bar{position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--green) 0%,var(--gold) 50%,var(--green) 100%)}
-.v-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-top:14px;padding-bottom:18px;border-bottom:1.5px solid var(--border)}
-.v-logo-wrap{width:100px;height:100px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;color:var(--green);flex-shrink:0;border:1px solid var(--border);background:var(--green-light);position:relative}
-.v-logo-wrap svg{width:40px;height:40px}
-.v-logo-wrap img{width:110px;height:110px;object-fit:cover;position:absolute;top:52%;left:50%;transform:translate(-50%,-50%)}
+/* ===== VOUCHER ===== */
+.voucher{width:794px;background:var(--paper);box-shadow:0 8px 40px rgba(0,0,0,.12);padding:40px 46px 56px;position:relative;font-family:var(--font-ui);flex-shrink:0;color:var(--ink)}
+.v-bar{position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--green-mid) 0%,var(--gold) 50%,var(--green-mid) 100%);opacity:.85}
+.v-header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-top:10px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.v-logo-wrap{width:92px;height:92px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;color:var(--green);flex-shrink:0;border:1px solid var(--border);background:var(--green-soft2);position:relative}
+.v-logo-wrap svg{width:38px;height:38px}
+.v-logo-wrap img{width:100px;height:100px;object-fit:cover;position:absolute;top:52%;left:50%;transform:translate(-50%,-50%)}
 .v-agency{display:flex;align-items:center;gap:12px}
-.v-agency-name{font-family:var(--font-head);font-size:1.1rem;font-weight:700;color:var(--green);line-height:1.2;margin-bottom:4px}
-.v-agency-info{font-size:.75rem;color:var(--ink-2);line-height:1.7}
+.v-agency-name{font-family:var(--font-head);font-size:1.05rem;font-weight:700;color:var(--green);line-height:1.25;margin-bottom:4px}
+.v-agency-info{font-size:.74rem;color:var(--ink-2);line-height:1.75}
 .v-agency-info.phones{color:var(--green);font-weight:600}
-.v-stamp{font-family:var(--font-head);font-size:.85rem;font-weight:700;color:var(--green);border:2px solid var(--green);border-radius:8px;padding:5px 12px;transform:rotate(-5deg);position:relative;flex-shrink:0;letter-spacing:.03em;text-transform:uppercase}
-.v-stamp::after{content:'';position:absolute;inset:3px;border:1px dashed var(--green-mid);border-radius:5px;opacity:.4}
-.v-title{text-align:center;font-family:var(--font-head);font-size:1.4rem;font-weight:700;color:var(--green);margin:20px 0 4px}
-.v-title-line{width:60px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 auto 18px}
-.v-meta{display:flex;gap:28px;background:var(--green-light);border-radius:8px;padding:10px 14px;margin-bottom:16px;flex-wrap:wrap}
+.v-stamp{font-family:var(--font-ui);font-size:.72rem;font-weight:600;color:var(--green);border:1.5px solid var(--green-mid);border-radius:20px;padding:5px 14px;flex-shrink:0;letter-spacing:.06em;text-transform:uppercase;background:var(--green-soft2)}
+.v-title{text-align:center;font-family:var(--font-head);font-size:1.5rem;font-weight:700;color:var(--green);margin:24px 0 6px}
+.v-title-line{width:56px;height:2px;background:var(--gold);margin:0 auto 20px;border-radius:2px;opacity:.8}
+.v-meta{display:flex;gap:30px;background:var(--green-soft2);border:1px solid var(--border-soft);border-radius:8px;padding:12px 16px;margin-bottom:18px;flex-wrap:wrap}
 .v-meta-item{display:flex;flex-direction:column;gap:2px}
-.v-meta-key{font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.v-meta-val{font-size:.85rem;font-weight:600;color:var(--ink)}
-.v-greeting{font-size:.85rem;color:var(--ink-2);line-height:1.75;padding:10px 14px;margin-bottom:16px;border-left:3px solid var(--gold);background:#fffdf5;border-radius:0 6px 6px 0}
+.v-meta-key{font-size:.58rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3)}
+.v-meta-val{font-size:.86rem;font-weight:600;color:var(--ink)}
+.v-greeting{font-size:.84rem;color:var(--ink-2);line-height:1.8;padding:12px 16px;margin-bottom:18px;border-left:3px solid var(--gold);background:#fbf8ef;border-radius:0 6px 6px 0}
 .v-greeting .arabic{font-family:var(--font-ar);font-size:1rem;color:var(--green);display:block;margin-bottom:4px}
-.v-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;margin-bottom:18px}
+.v-info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin-bottom:20px}
 .v-info-item{display:flex;flex-direction:column;gap:3px}
-.v-info-key{font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3)}
+.v-info-key{font-size:.58rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .v-info-val{font-size:.9rem;font-weight:600;color:var(--ink)}
-.v-sec-head{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--green);margin-bottom:8px;display:flex;align-items:center;gap:8px}
-.v-sec-head::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0}
-.v-sec-head::after{content:'';flex:1;height:1px;background:var(--border)}
-.v-city-badge{display:inline-flex;align-items:center;gap:4px;font-size:.68rem;font-weight:700;padding:3px 10px;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
-.v-city-badge.makkah{background:#d6ece9;color:#1a5c52}
-.v-city-badge.madinah{background:#fdf0d6;color:#7a5010}
-.v-city-badge.transport{background:#dde2f5;color:#2c3e6b}
-.v-city-badge.flight{background:#e8dff5;color:#4a1d8c}
-.v-hotel-block{margin-bottom:16px}
+.v-sec-head{font-size:.66rem;font-weight:600;text-transform:uppercase;letter-spacing:.11em;color:var(--green);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.v-sec-head .ic{width:15px;height:15px;color:var(--gold);flex-shrink:0}
+.v-sec-head::after{content:'';flex:1;height:1px;background:var(--border-soft)}
+.v-city-badge{display:inline-flex;align-items:center;gap:4px;font-size:.66rem;font-weight:600;padding:3px 10px;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
+.v-hotel-block{margin-bottom:18px}
 .v-hotel-block:last-child{margin-bottom:0}
-.v-table{width:100%;border-collapse:collapse;margin-bottom:14px;font-size:.74rem}
-.v-table thead th{background:var(--green);color:#fff;font-size:.6rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 6px;text-align:left}
-.v-table thead th:first-child{border-radius:6px 0 0 0}
-.v-table thead th:last-child{border-radius:0 6px 0 0}
-.v-table tbody td{padding:6px;border-bottom:1px solid var(--border);color:var(--ink-2);font-size:.74rem}
-.v-table tbody tr:nth-child(even){background:#f5f9f8}
-.v-table-transport thead th{background:#2c3e6b}
-.v-table-madinah thead th{background:#7a5010}
+.v-hotel-name{font-family:var(--font-ui);font-size:15px;font-weight:600;color:#2a2a2a;margin-bottom:8px;padding-left:10px;border-left:3px solid var(--gold);line-height:1.3;letter-spacing:.01em}
+.v-table{width:100%;border-collapse:collapse;margin-bottom:14px;font-size:.74rem;border:1px solid var(--border-soft);border-radius:8px;overflow:hidden}
+.v-table thead th{background:var(--green-soft2);color:var(--green);font-size:.58rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:8px 7px;text-align:left;border-bottom:1px solid var(--border)}
+.v-table tbody td{padding:7px;border-bottom:1px solid var(--border-soft);color:var(--ink-2);font-size:.74rem}
+.v-table tbody tr:last-child td{border-bottom:none}
+.v-table tbody tr:nth-child(even){background:#fcfbf7}
+.v-table-transport thead th{background:#eef0f7;color:#33406b}
+.v-table-madinah thead th{background:#faf3e2;color:#7a5a12}
 
-/* Flight section - simple table style */
-.v-flight-wrap{margin-bottom:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.v-flight-block{border:1.5px solid var(--ink);border-radius:0;overflow:hidden}
+.v-flight-wrap{margin-bottom:16px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.v-flight-block{border:1px solid var(--border);border-radius:8px;overflow:hidden;background:#fff}
 .v-flight-block.hidden{display:none}
-.v-flight-label{font-size:.78rem;font-weight:700;text-align:center;padding:7px 8px;background:#f0f0f0;border-bottom:1.5px solid var(--ink)}
-.v-flight-table-simple{width:100%;border-collapse:collapse;font-size:.74rem}
-.v-flight-table-simple th{padding:6px 8px;text-align:left;font-weight:700;border-bottom:1.5px solid var(--ink);border-right:1px solid #ccc}
-.v-flight-table-simple th:last-child{border-right:none}
-.v-flight-table-simple td{padding:6px 8px;border-right:1px solid #ccc;font-family:monospace;font-weight:600;color:var(--ink)}
-.v-flight-table-simple td:last-child{border-right:none}
-.v-flight-table-simple tr+tr td{border-top:1px solid #e3e3e3}
+.v-flight-label{display:flex;align-items:center;justify-content:center;gap:5px;font-size:.72rem;font-weight:600;padding:7px;background:var(--green-soft2);color:var(--green);border-bottom:1px solid var(--border)}
+.v-flight-label .ic{width:13px;height:13px;flex-shrink:0}
+.v-flight-table-simple{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.72rem}
+.v-flight-table-simple th{padding:6px 6px;text-align:left;font-weight:600;font-size:.56rem;border-bottom:1px solid var(--border);color:var(--ink-3);text-transform:uppercase;letter-spacing:.05em;background:#fcfbf7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v-flight-table-simple td{padding:6px 6px;font-family:var(--font-ui);font-weight:600;color:var(--ink);font-size:.72rem;border-top:1px solid var(--border-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v-flight-table-simple tr:first-child td{border-top:none}
+.v-flight-table-simple th:nth-child(1),.v-flight-table-simple td:nth-child(1){width:22%}
+.v-flight-table-simple th:nth-child(2),.v-flight-table-simple td:nth-child(2){width:20%}
+.v-flight-table-simple th:nth-child(3),.v-flight-table-simple td:nth-child(3){width:29%}
+.v-flight-table-simple th:nth-child(4),.v-flight-table-simple td:nth-child(4){width:29%}
 
-.hcn{font-weight:700;color:var(--gold)}
-.v-pax-table{width:100%;border-collapse:collapse;margin-bottom:18px;font-size:.74rem}
-.v-pax-table thead th{background:#2a4a42;color:#fff;font-size:.6rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:7px 6px;text-align:left}
-.v-pax-table thead th:first-child{border-radius:6px 0 0 0}
-.v-pax-table thead th:last-child{border-radius:0 6px 0 0}
-.v-pax-table tbody td{padding:6px;border-bottom:1px solid var(--border);color:var(--ink-2)}
-.v-pax-table tbody tr:nth-child(even){background:#f5f9f8}
-.passport-no{font-family:monospace;font-size:.76rem;color:var(--ink);font-weight:600;letter-spacing:.04em}
+.hcn{font-weight:600;color:var(--gold)}
+.v-pax-table{width:100%;border-collapse:collapse;margin-bottom:20px;font-size:.76rem;border:1px solid var(--border-soft);border-radius:8px;overflow:hidden}
+.v-pax-table thead th{background:var(--green-soft2);color:var(--green);font-size:.58rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:8px 7px;text-align:left;border-bottom:1px solid var(--border)}
+.v-pax-table tbody td{padding:7px;border-bottom:1px solid var(--border-soft);color:var(--ink-2)}
+.v-pax-table tbody tr:last-child td{border-bottom:none}
+.v-pax-table tbody tr:nth-child(even){background:#fcfbf7}
+.passport-no{font-family:monospace;font-size:.78rem;color:var(--ink);font-weight:600;letter-spacing:.04em}
 .v-terms{padding-left:18px;margin-bottom:18px}
-.v-terms li{font-size:.76rem;color:var(--ink-2);line-height:1.6;margin-bottom:4px}
-.v-divider{height:1px;background:var(--border);margin:16px 0}
-
-/* Dual contact block */
+.v-terms li{font-size:.76rem;color:var(--ink-2);line-height:1.7;margin-bottom:5px}
+.v-divider{height:1px;background:var(--border-soft);margin:18px 0}
 .v-contact-dual{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
-.v-contact-card{background:var(--green-light);border-radius:8px;padding:10px 14px}
-.v-contact-card.madinah-card{background:#fdf0d6}
-.v-contact-label{font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
-.v-contact-name{font-size:.82rem;font-weight:700;color:var(--green);margin-bottom:1px}
-.v-contact-card.madinah-card .v-contact-name{color:#7a5010}
-.v-contact-num{font-size:.88rem;font-weight:700;color:var(--green)}
-.v-contact-card.madinah-card .v-contact-num{color:#7a5010}
-
+.v-contact-card{background:var(--green-soft2);border:1px solid var(--border-soft);border-radius:8px;padding:12px 14px}
+.v-contact-card.madinah-card{background:#fbf5e6;border-color:#f0e4c6}
+.v-contact-label{font-size:.58rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
+.v-contact-name{font-size:.8rem;font-weight:600;color:var(--green);margin-bottom:1px}
+.v-contact-card.madinah-card .v-contact-name{color:#7a5a12}
+.v-contact-num{font-size:.9rem;font-weight:700;color:var(--green)}
+.v-contact-card.madinah-card .v-contact-num{color:#7a5a12}
 .v-closing{font-family:var(--font-head);font-style:italic;font-size:.95rem;color:var(--ink-2);margin-top:18px}
-.v-closing2{font-size:.82rem;color:var(--ink-3);margin-top:6px;font-style:italic}
+.v-closing2{font-size:.8rem;color:var(--ink-3);margin-top:6px;font-style:italic}
 .v-qr-block{display:flex;align-items:center;gap:14px;margin-top:20px;padding-top:16px;border-top:1px dashed var(--border)}
-.v-qr-block .qrbox{width:80px;height:80px;background:#fff;border:1px solid var(--border);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:4px}
+.v-qr-block .qrbox{width:78px;height:78px;background:#fff;border:1px solid var(--border);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:4px}
 .v-qr-block .qrbox img,.v-qr-block .qrbox canvas{width:100%;height:100%}
-.v-qr-text{font-size:.72rem;color:var(--ink-3);line-height:1.6}
-.v-qr-text b{color:var(--green);font-weight:700}
-.v-footer{position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--green) 0%,var(--gold) 50%,var(--green) 100%)}
+.v-qr-text{font-size:.72rem;color:var(--ink-3);line-height:1.65}
+.v-qr-text b{color:var(--green);font-weight:600}
+.v-footer{position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--green-mid) 0%,var(--gold) 50%,var(--green-mid) 100%);opacity:.85}
 
-.panel-card{width:794px;background:var(--paper);border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,.1);padding:20px 24px;flex-shrink:0}
+.panel-card{width:794px;background:var(--paper);border-radius:10px;box-shadow:0 4px 20px rgba(0,0,0,.08);padding:20px 24px;flex-shrink:0}
 .panel-card h3{font-family:var(--font-head);font-size:1rem;color:var(--green);margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.panel-card h3 svg{width:18px;height:18px}
-.panel-note{font-size:.78rem;color:var(--ink-3);line-height:1.6;margin-top:8px;padding:10px 12px;background:#fffdf5;border-left:3px solid var(--gold);border-radius:0 6px 6px 0}
+.panel-note{font-size:.78rem;color:var(--ink-3);line-height:1.6;margin-top:8px;padding:10px 12px;background:#fbf8ef;border-left:3px solid var(--gold);border-radius:0 6px 6px 0}
 .panel-note b{color:var(--green)}
-.panel-note code{background:#eef3f1;padding:1px 5px;border-radius:3px;font-size:.76rem}
+.panel-note code{background:var(--green-soft);padding:1px 5px;border-radius:3px;font-size:.76rem}
 .hidden{display:none!important}
 
-/* PRINT — multi-page support */
 @media print{
   @page{size:A4;margin:10mm 13mm}
-  html,body{margin:0!important;padding:0!important;height:auto!important}
+  html,body{margin:0!important;padding:0!important;height:auto!important;background:#fff!important}
   body *{visibility:hidden}
   .voucher,.voucher *{visibility:visible}
-  .voucher{position:absolute!important;top:0!important;left:0!important;margin:0!important;width:100%!important;min-height:auto!important;box-shadow:none!important;padding:0!important;font-size:9.5pt}
-  .v-bar{display:none}
-  .v-footer{display:none}
-  .v-title{font-size:16pt}
-  .v-agency-name{font-size:11.5pt}
-  .v-table,.v-pax-table,.v-flight-table-simple{font-size:7.5pt;page-break-inside:auto}
+  .voucher{position:absolute!important;top:0!important;left:0!important;margin:0!important;width:100%!important;min-height:auto!important;box-shadow:none!important;padding:0!important;font-size:9pt;background:#fff!important}
+  .v-bar,.v-footer{display:none}
+  .v-title{font-size:15pt}
+  .v-agency-name{font-size:11pt}
+  .v-hotel-name{font-size:11pt}
+  .v-table,.v-pax-table{font-size:7pt}
+  .v-flight-table-simple{font-size:7pt}
+  .v-flight-table-simple th{font-size:6pt}
+  .v-flight-table-simple td{font-size:7pt}
+  .v-flight-label{font-size:7.5pt}
   .v-table thead,.v-pax-table thead,.v-flight-table-simple thead{page-break-inside:avoid}
   .v-table tbody tr,.v-pax-table tbody tr{page-break-inside:avoid}
-  .v-flight-block{page-break-inside:avoid}
-  .v-hotel-block{page-break-inside:avoid}
-  .v-table thead th,.v-table-madinah thead th,.v-table-transport thead th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .v-pax-table thead th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .v-flight-label{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .v-contact-card,.v-contact-card.madinah-card{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .v-meta{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .v-greeting{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .v-sec-head::before,.v-title-line{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .v-flight-block,.v-hotel-block{page-break-inside:avoid}
+  .v-table thead th,.v-pax-table thead th,.v-flight-label,.v-contact-card,.v-meta,.v-greeting{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 @media(max-width:900px){.workspace{grid-template-columns:1fr;height:auto}.editor{max-height:55vh}.preview{padding:16px}.voucher,.panel-card{width:100%;min-height:auto;padding:24px 16px 32px}}
 button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--green-mid);outline-offset:2px}
@@ -221,17 +217,15 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   </div>
   <div class="topbar-btns">
     <button class="btn btn-outline" id="newBtn">New</button>
-    <button class="btn btn-gold" id="downloadTrackBtn">⬇ Download Tracking Page</button>
-    <button class="btn btn-white" id="printBtn">🖨 Print / PDF</button>
+    <button class="btn btn-gold" id="downloadTrackBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M4 21h16"/></svg> Download Tracking Page</button>
+    <button class="btn btn-white" id="printBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 17h12v4H6z"/></svg> Print / PDF</button>
   </div>
 </header>
 
 <div class="workspace">
   <aside class="editor"><div class="editor-inner">
-
-    <!-- Agency -->
     <div class="section">
-      <div class="sec-title">Agency Letterhead</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg> Agency Letterhead</div>
       <div class="field"><label>Agency Name</label><input id="agencyName" value="KARWAN E MARHABA TRAVEL &amp; TOURS"></div>
       <div class="field"><label>Address</label><input id="agencyAddress" value="Near Kanzul Eiman Masjid, Dhak Road, Sukkur"></div>
       <div class="row2"><div class="field"><label>Phone 1</label><input id="phone1" value="071-5620922"></div><div class="field"><label>Phone 2</label><input id="phone2" value="0315-3470898"></div></div>
@@ -239,25 +233,24 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
         <div class="logo-upload-row">
           <input type="file" id="logoFile" accept="image/*" hidden>
           <button class="btn" style="background:var(--green);color:#fff;border:none;" id="logoPick">Choose Image</button>
-          <button class="btn" style="background:#fff;color:var(--ink-2);border:1px solid var(--border);font-size:.74rem;" id="logoRemove">Remove</button>
+          <button class="btn" style="background:#fff;color:var(--ink-2);border:1px solid var(--border);font-size:.72rem;" id="logoRemove">Remove</button>
           <span class="logo-fname" id="logoName">No file — default logo shown</span>
         </div>
       </div>
     </div>
 
-    <!-- Tracking URL -->
     <div class="section">
-      <div class="sec-title">Tracking Page Link</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg> Tracking Page Link</div>
       <div class="field">
         <label>Your hosting web address</label>
-        <input id="baseUrl" placeholder="https://github.com/KARWAN-E-MARHABA/VOUCHER/" value="">
+        <input id="baseUrl" placeholder="https://yourname.github.io/vouchers/" value="">
         <span class="hint">Paste your GitHub Pages address here. Leave empty for sample link.</span>
       </div>
     </div>
 
-    <!-- Voucher Info -->
     <div class="section">
-      <div class="sec-title">Voucher Info</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg> Voucher Info</div>
+      <div class="field"><label>Voucher Heading (editable)</label><input id="vHeading" value="Guest Voucher"></div>
       <div class="row2"><div class="field"><label>Date</label><input type="date" id="vDate"></div><div class="field"><label>Voucher No.</label><input id="vNo" value="22588"></div></div>
       <div class="row2">
         <div class="field"><label>From (Agency Rep)</label><input id="fromName" value="Karwan e Marhaba" placeholder="e.g. Haris / Office"></div>
@@ -265,76 +258,31 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
       </div>
     </div>
 
-    <!-- Guest -->
     <div class="section">
-      <div class="sec-title">Guest Info</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg> Guest Info</div>
       <div class="field"><label>Group / Lead Guest Name</label><input id="guestName" value="Syed Muhammad Minhajuddin"></div>
       <div class="field"><label>Nationality</label><input id="nationality" value="Pakistan"></div>
     </div>
 
-    <!-- Passengers -->
     <div class="section">
-      <div class="sec-title">👥 Passengers &amp; Passports</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15c2 0 5 1 5 4"/></svg> Passengers &amp; Passports</div>
       <div class="pax-head"><span>Name</span><span>Passport No.</span><span>Type</span><span></span></div>
       <div id="paxList"></div>
-      <button class="btn-add" id="addPax">
-        <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        Add Passenger
-      </button>
+      <button class="btn-add" id="addPax"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Add Passenger</button>
     </div>
 
-    <!-- Section Order -->
     <div class="section">
-      <div class="sec-title">🔀 Section Order</div>
-      <div class="field">
-        <label>Which city appears first in the voucher?</label>
-        <select id="cityOrder">
-          <option value="makkah-first" selected>Makkah first, then Madinah</option>
-          <option value="madinah-first">Madinah first, then Makkah</option>
-        </select>
-        <span class="hint">Yeh order voucher aur tracking page dono men apply hoga.</span>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V5h6v16"/><path d="M13 21V9h6v12"/></svg> Hotel Sections (Makkah / Madinah — any order)</div>
+      <div style="font-size:.7rem;color:var(--ink-3);margin-bottom:10px;line-height:1.5">Sections ka order yahan set karo. Har section ke andar multiple hotels add kar sakte ho. ▲ ▼ se move karo, ✕ se remove.</div>
+      <div id="citySectionsList"></div>
+      <div style="display:flex;gap:8px;margin-top:6px;">
+        <button class="btn-add" id="addMakkahSec" style="margin-top:0;"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Add Makkah Section</button>
+        <button class="btn-add" id="addMadinahSec" style="margin-top:0;"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Add Madinah Section</button>
       </div>
     </div>
 
-    <!-- Makkah Hotel -->
-    <div class="section" id="makkahEditSection">
-      <div class="sec-title">🕋 Makkah Hotel</div>
-      <div class="hotel-card">
-        <div class="toggle-row">
-          <label class="toggle"><input type="checkbox" id="makkahEnabled" checked><span class="toggle-slider"></span></label>
-          <span class="toggle-label">Include Makkah Hotel</span>
-        </div>
-        <div id="makkahFields">
-          <div id="makkahHotelsList"></div>
-          <button class="btn-add" id="addMakkahHotel">
-            <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            Add Another Makkah Hotel
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Madinah Hotel -->
-    <div class="section" id="madinahEditSection">
-      <div class="sec-title">🕌 Madinah Hotel</div>
-      <div class="hotel-card">
-        <div class="toggle-row">
-          <label class="toggle"><input type="checkbox" id="madinahEnabled"><span class="toggle-slider"></span></label>
-          <span class="toggle-label">Include Madinah Hotel</span>
-        </div>
-        <div id="madinahFields" class="hidden">
-          <div id="madinahHotelsList"></div>
-          <button class="btn-add" id="addMadinahHotel">
-            <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            Add Another Madinah Hotel
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Transport -->
     <div class="section">
-      <div class="sec-title">🚌 Transport</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M3 11h18"/><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg> Transport</div>
       <div class="hotel-card">
         <div class="toggle-row">
           <label class="toggle"><input type="checkbox" id="transportEnabled"><span class="toggle-slider"></span></label>
@@ -343,57 +291,42 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
         <div id="transportFields" class="hidden">
           <div class="transport-head"><span>Route / Description</span><span>Date</span><span>Time</span><span>Type</span><span></span></div>
           <div id="transportList"></div>
-          <button class="btn-add" id="addTransport">
-            <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            Add Transport Row
-          </button>
+          <button class="btn-add" id="addTransport"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Add Transport Row</button>
         </div>
       </div>
     </div>
 
-    <!-- Flights -->
     <div class="section">
-      <div class="sec-title">✈️ Flight Details</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14l20-8-6 16-4-6-6-2z"/><path d="M12 16l-2 4"/></svg> Flight Details</div>
       <div class="hotel-card">
         <div class="toggle-row">
           <label class="toggle"><input type="checkbox" id="flightEnabled"><span class="toggle-slider"></span></label>
           <span class="toggle-label">Include Flight Details</span>
         </div>
         <div id="flightFields" class="hidden">
-          <div style="font-size:.7rem;font-weight:700;color:#4a1d8c;margin-bottom:4px;letter-spacing:.04em;">🛫 Departure</div>
+          <div style="display:flex;align-items:center;gap:5px;font-size:.7rem;font-weight:600;color:#4a1d8c;margin-bottom:4px;letter-spacing:.04em;"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 10l7-7 7 7"/></svg> Departure</div>
           <div class="hint" style="margin-bottom:6px;display:block;">Example: PK 731 10JUL KHI JED 1010 1220 — agar arrival time departure time se kam ho to arrival date par khud "+1" lag jayega.</div>
           <div class="flight-head"><span>Flight</span><span>Date</span><span>Sector</span><span>Dep Time</span><span>Arr Time</span><span></span></div>
           <div id="depFlightList"></div>
-          <button class="btn-add" id="addDepFlight" style="margin-bottom:14px;">
-            <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            Add Departure Flight
-          </button>
-          <div style="font-size:.7rem;font-weight:700;color:#1a3a7a;margin-bottom:4px;letter-spacing:.04em;">🛬 Return</div>
+          <button class="btn-add" id="addDepFlight" style="margin-bottom:14px;"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Add Departure Flight</button>
+          <div style="display:flex;align-items:center;gap:5px;font-size:.7rem;font-weight:600;color:#1a3a7a;margin-bottom:4px;letter-spacing:.04em;"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3"/><path d="M5 14l7 7 7-7"/></svg> Return</div>
           <div class="hint" style="margin-bottom:6px;display:block;">Example: PK 732 21JUL JED KHI 2220 0440</div>
           <div class="flight-head"><span>Flight</span><span>Date</span><span>Sector</span><span>Dep Time</span><span>Arr Time</span><span></span></div>
           <div id="retFlightList"></div>
-          <button class="btn-add" id="addRetFlight">
-            <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            Add Return Flight
-          </button>
+          <button class="btn-add" id="addRetFlight"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Add Return Flight</button>
         </div>
       </div>
     </div>
 
-    <!-- Terms -->
     <div class="section">
-      <div class="sec-title">Terms &amp; Conditions</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg> Terms &amp; Conditions</div>
       <div id="termsList" class="terms-list"></div>
-      <button class="btn-add" id="addTerm">
-        <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        Add Term
-      </button>
+      <button class="btn-add" id="addTerm"><svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg> Add Term</button>
     </div>
 
-    <!-- Contact -->
     <div class="section">
-      <div class="sec-title">Contact &amp; Sign-off</div>
-      <div style="font-size:.72rem;font-weight:700;color:var(--green);margin-bottom:6px;letter-spacing:.04em;">🕋 Makkah Contact</div>
+      <div class="sec-title"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Contact &amp; Sign-off</div>
+      <div style="display:flex;align-items:center;gap:5px;font-size:.7rem;font-weight:600;color:var(--green);margin-bottom:6px;letter-spacing:.04em;"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7h14v14"/><path d="M9 21V11h6v10"/><path d="M12 3v4"/></svg> Makkah Contact</div>
       <div class="toggle-row" style="margin-bottom:6px;">
         <label class="toggle"><input type="checkbox" id="makkahContactEnabled" checked><span class="toggle-slider"></span></label>
         <span class="toggle-label">Include Makkah Contact</span>
@@ -402,7 +335,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
         <div class="field"><label>Makkah Contact Label</label><input id="makkahContactLabel" value="Contact (Makkah Staff Only)"></div>
         <div class="row2"><div class="field"><label>Makkah Contact Name</label><input id="makkahContactName" value="Haris"></div><div class="field"><label>Makkah Contact Number</label><input id="makkahContactNum" value="0580652033"></div></div>
       </div>
-      <div style="font-size:.72rem;font-weight:700;color:#7a5010;margin:10px 0 6px;letter-spacing:.04em;">🕌 Madinah Contact</div>
+      <div style="display:flex;align-items:center;gap:5px;font-size:.7rem;font-weight:600;color:#7a5a12;margin:10px 0 6px;letter-spacing:.04em;"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10l7-5 7 5v11"/><path d="M12 8v4"/><path d="M10 12h4"/></svg> Madinah Contact</div>
       <div class="toggle-row" style="margin-bottom:6px;">
         <label class="toggle"><input type="checkbox" id="madinahContactEnabled"><span class="toggle-slider"></span></label>
         <span class="toggle-label">Include Madinah Contact</span>
@@ -414,7 +347,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
       <div class="field" style="margin-top:10px;"><label>Closing Line</label><input id="closing" value="Thank You and Best Regards"></div>
       <div class="field"><label>Second Closing Line</label><input id="closing2" value=""></div>
     </div>
-
   </div></aside>
 
   <main class="preview">
@@ -435,7 +367,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
         <div class="v-stamp" id="o-status">Confirmed</div>
       </header>
 
-      <div class="v-title">Guest Voucher</div>
+      <div class="v-title" id="o-vHeading">Guest Voucher</div>
       <div class="v-title-line"></div>
 
       <div class="v-meta">
@@ -454,51 +386,37 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
         <div class="v-info-item"><div class="v-info-key">Nationality</div><div class="v-info-val" id="o-nat">Pakistan</div></div>
       </div>
 
-      <!-- Passengers Preview -->
       <div id="o-pax-section">
-        <div class="v-sec-head">Passengers <span class="v-city-badge" style="background:#eef3f1;color:#2a4a42">Passport Details</span></div>
+        <div class="v-sec-head"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15c2 0 5 1 5 4"/></svg> Passengers <span class="v-city-badge" style="background:#eef5f3;color:#1f5c53">Passport Details</span></div>
         <table class="v-pax-table"><thead><tr><th>#</th><th>Passenger Name</th><th>Passport No.</th><th>Type</th></tr></thead><tbody id="o-pax-tbody"></tbody></table>
       </div>
 
-      <!-- Makkah Hotel Preview -->
-      <div id="o-makkah-section">
-        <div class="v-sec-head">🕋 Makkah Hotel</div>
-        <div id="o-makkah-content"></div>
-      </div>
+      <div id="o-hotel-sections"></div>
 
-      <!-- Madinah Hotel Preview -->
-      <div id="o-madinah-section" class="hidden">
-        <div class="v-sec-head">🕌 Madinah Hotel</div>
-        <div id="o-madinah-content"></div>
-      </div>
-
-      <!-- Transport Preview -->
       <div id="o-transport-section" class="hidden">
-        <div class="v-sec-head">🚌 Transport Details</div>
+        <div class="v-sec-head"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M3 11h18"/><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg> Transport Details</div>
         <table class="v-table v-table-transport"><thead><tr><th>#</th><th>Route / Description</th><th>Date</th><th>Time</th><th>Type</th></tr></thead><tbody id="o-transport-tbody"></tbody></table>
       </div>
 
-      <!-- Flight Preview -->
       <div id="o-flight-section" class="hidden">
-        <div class="v-sec-head">✈️ Flight Details</div>
+        <div class="v-sec-head"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14l20-8-6 16-4-6-6-2z"/><path d="M12 16l-2 4"/></svg> Flight Details</div>
         <div class="v-flight-wrap">
           <div class="v-flight-block" id="o-dep-flight-block">
-            <div class="v-flight-label">Departure</div>
+            <div class="v-flight-label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M5 10l7-7 7 7"/></svg> Departure</div>
             <table class="v-flight-table-simple"><thead><tr><th>Flight</th><th>Sector</th><th>Departure</th><th>Arrival</th></tr></thead><tbody id="o-dep-flight-tbody"></tbody></table>
           </div>
           <div class="v-flight-block" id="o-ret-flight-block">
-            <div class="v-flight-label">Return</div>
+            <div class="v-flight-label"><svg class="ic" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V3"/><path d="M5 14l7 7 7-7"/></svg> Return</div>
             <table class="v-flight-table-simple"><thead><tr><th>Flight</th><th>Sector</th><th>Departure</th><th>Arrival</th></tr></thead><tbody id="o-ret-flight-tbody"></tbody></table>
           </div>
         </div>
       </div>
 
-      <div class="v-sec-head">Terms &amp; Conditions</div>
+      <div class="v-sec-head"><svg class="ic" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/></svg> Terms &amp; Conditions</div>
       <ol class="v-terms" id="o-terms"></ol>
 
       <div class="v-divider"></div>
 
-      <!-- Dual contact block -->
       <div id="o-contact-section">
         <div class="v-contact-dual">
           <div class="v-contact-card" id="o-makkah-contact-card">
@@ -525,13 +443,13 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     </div>
 
     <div class="panel-card">
-      <h3><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" stroke="currentColor" stroke-width="1.6"/><rect x="14" y="3" width="7" height="7" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="14" width="7" height="7" stroke="currentColor" stroke-width="1.6"/></svg>How to publish the customer tracking page (free, one-time setup)</h3>
+      <h3><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>How to publish the customer tracking page (free, one-time setup)</h3>
       <ol style="padding-left:18px;font-size:.82rem;color:var(--ink-2);line-height:1.8">
         <li>Create a free account at <b>github.com</b> if you don't have one.</li>
-        <li>Create a new repository named e.g. <code style="background:#eef3f1;padding:1px 5px;border-radius:3px">vouchers</code>, and turn on <b>GitHub Pages</b> in its Settings → Pages (branch: main, folder: /root).</li>
+        <li>Create a new repository named e.g. <code>vouchers</code>, and turn on <b>GitHub Pages</b> in its Settings → Pages (branch: main, folder: /root).</li>
         <li>Click <b>"Download Tracking Page"</b> above for each customer — it saves one HTML file named after their voucher number.</li>
-        <li>Upload that file into your <code style="background:#eef3f1;padding:1px 5px;border-radius:3px">vouchers</code> repository (drag and drop on the GitHub website works fine).</li>
-        <li>Your customer's page is now live at <code style="background:#eef3f1;padding:1px 5px;border-radius:3px">https://yourname.github.io/vouchers/22588.html</code> — paste that base address into the "Your hosting web address" box on the left, and the QR code updates automatically.</li>
+        <li>Upload that file into your <code>vouchers</code> repository (drag and drop on the GitHub website works fine).</li>
+        <li>Your customer's page is now live at <code>https://yourname.github.io/vouchers/22588.html</code> — paste that base address into the "Your hosting web address" box on the left, and the QR code updates automatically.</li>
       </ol>
       <div class="panel-note">Tip: you only do steps 1–2 once. After that, for every new customer you just fill the form, click <b>Download Tracking Page</b>, and drag the file into the same GitHub repository.</div>
     </div>
@@ -539,16 +457,15 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 </div>
 
 <script>
-// ===================== STATE =====================
-let makkahHotels = [{name:'Fajr Al Badea 4', rows:[{hcn:'55840-1',checkin:'2026-07-06',checkout:'2026-07-08',nights:2,roomType:'Triple',pax:3,rooms:1,meal:'R/O'}]}];
-let madinahHotels = [];
+let citySections = [
+  {city:'makkah', hotels:[{name:'Fajr Al Badea 4', rows:[{hcn:'55840-1',checkin:'2026-07-06',checkout:'2026-07-08',nights:2,roomType:'Triple',pax:3,rooms:1,meal:'R/O'}]}]}
+];
 let transportRows = [];
 let depFlights = [];
 let retFlights = [];
 let passengers = [{name:'Syed Muhammad Minhajuddin',passport:'AB1234567',type:'Adult'}];
 let terms = ['KSA hotel standard check-in / check-out times: Check-in 16:00, Check-out 12:00 (Noon).','If you choose the transport visa, you must travel using their bus; if you use any other transport, you will be responsible for any penalties.','If there is an issue with check-in or room due to rush at the hotels, we will provide a similar or upgraded hotel; please remain patient in such situations.','We assure you the best services and look forward to welcoming you.'];
 let logoUrl = null;
-let cityOrder = 'makkah-first';
 
 const $ = id => document.getElementById(id);
 const esc = s => { const d = document.createElement('div'); d.textContent = s ?? ''; return d.innerHTML };
@@ -562,11 +479,21 @@ const isNextDayArrival = (depTime, arrTime) => {
   return a < d;
 };
 
-// ===================== BASIC BINDS =====================
+const ICON = {
+  kaaba: `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-7h6v7"/><path d="M5 11h14"/></svg>`,
+  mosque: `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V12a7 7 0 0 1 14 0v9"/><path d="M12 5V3"/><circle cx="12" cy="4" r=".8"/><path d="M9 21v-5a3 3 0 0 1 6 0v5"/></svg>`,
+  bus: `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M3 11h18"/><circle cx="7" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg>`,
+  plane: `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 14l20-8-6 16-4-6-6-2z"/><path d="M12 16l-2 4"/></svg>`,
+  users: `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15c2 0 5 1 5 4"/></svg>`,
+  up: `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>`,
+  down: `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M19 12l-7 7-7-7"/></svg>`,
+  plus: `<svg viewBox="0 0 16 16" width="13" height="13" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`
+};
+
 const binds = [
   ['agencyName','o-agencyName'],['agencyAddress','o-agencyAddress'],
   ['phone1','o-phone1'],['phone2','o-phone2'],
-  ['fromName','o-from'],
+  ['fromName','o-from'],['vHeading','o-vHeading'],
   ['vNo','o-vno'],['guestName','o-guest'],['nationality','o-nat'],
   ['makkahContactLabel','o-makkahContactLabel'],['makkahContactName','o-makkahContactName'],['makkahContactNum','o-makkahContactNum'],
   ['madinahContactLabel','o-madinahContactLabel'],['madinahContactName','o-madinahContactName'],['madinahContactNum','o-madinahContactNum'],
@@ -587,31 +514,6 @@ oDate.textContent = fmtDate(vDate.value);
 const statusEl = $('status'), oStatus = $('o-status');
 statusEl.addEventListener('change', () => { oStatus.textContent = statusEl.value; refreshQR(); });
 
-// ===================== SECTION ORDER =====================
-function applySectionOrder(){
-  const makkahPrev = $('o-makkah-section'), madinahPrev = $('o-madinah-section');
-  const pParent = makkahPrev.parentNode;
-  if (cityOrder === 'madinah-first') pParent.insertBefore(madinahPrev, makkahPrev);
-  else pParent.insertBefore(makkahPrev, madinahPrev);
-
-  const makkahEdit = $('makkahEditSection'), madinahEdit = $('madinahEditSection');
-  const eParent = makkahEdit.parentNode;
-  if (cityOrder === 'madinah-first') eParent.insertBefore(madinahEdit, makkahEdit);
-  else eParent.insertBefore(makkahEdit, madinahEdit);
-}
-$('cityOrder').addEventListener('change', () => { cityOrder = $('cityOrder').value; applySectionOrder(); refreshQR(); });
-
-// ===================== TOGGLES =====================
-$('makkahEnabled').addEventListener('change', () => {
-  $('makkahFields').classList.toggle('hidden', !$('makkahEnabled').checked);
-  $('o-makkah-section').classList.toggle('hidden', !$('makkahEnabled').checked);
-  refreshQR();
-});
-$('madinahEnabled').addEventListener('change', () => {
-  $('madinahFields').classList.toggle('hidden', !$('madinahEnabled').checked);
-  $('o-madinah-section').classList.toggle('hidden', !$('madinahEnabled').checked);
-  refreshQR();
-});
 $('transportEnabled').addEventListener('change', () => {
   $('transportFields').classList.toggle('hidden', !$('transportEnabled').checked);
   $('o-transport-section').classList.toggle('hidden', !$('transportEnabled').checked);
@@ -635,7 +537,6 @@ $('madinahContactEnabled').addEventListener('change', () => {
   refreshQR();
 });
 
-// ===================== PASSENGERS =====================
 function renderPax() {
   const list = $('paxList'); list.innerHTML = '';
   passengers.forEach((p, i) => {
@@ -670,10 +571,9 @@ function renderPaxTable() {
 }
 $('addPax').addEventListener('click', () => { passengers.push({name:'',passport:'',type:'Adult'}); renderPax(); renderPaxTable(); refreshQR(); });
 
-// ===================== HOTELS (Makkah / Madinah — multiple hotels each) =====================
 function blankRow() { return {hcn:'',checkin:'',checkout:'',nights:'',roomType:'',pax:'',rooms:'',meal:''}; }
 
-function makeHotelBookingRow(row, rIdx, rowsArr, hotels, containerId, cityKey) {
+function makeHotelBookingRow(row, rIdx, rowsArr) {
   const tpl = document.createElement('div');
   tpl.className = 'row-card-mak';
   tpl.innerHTML = `
@@ -695,84 +595,135 @@ function makeHotelBookingRow(row, rIdx, rowsArr, hotels, containerId, cityKey) {
         const n = calcN(row.checkin, row.checkout);
         if (n !== '') { row.nights = n; tpl.querySelector('[data-k="nights"]').value = n; }
       }
-      renderHotelsPreview(cityKey); refreshQR();
+      renderHotelSectionsPreview(); refreshQR();
     });
   });
   tpl.querySelector('.row-del').addEventListener('click', () => {
     rowsArr.splice(rIdx, 1);
-    renderHotelsEditor(hotels, containerId, cityKey);
-    renderHotelsPreview(cityKey); refreshQR();
+    renderHotelSectionsEditor();
+    renderHotelSectionsPreview(); refreshQR();
   });
   return tpl;
 }
 
-function renderHotelsEditor(hotels, containerId, cityKey) {
-  const container = $(containerId);
+function renderHotelSectionsEditor() {
+  const container = $('citySectionsList');
   container.innerHTML = '';
-  hotels.forEach((hotel, hIdx) => {
-    const block = document.createElement('div');
-    block.className = 'hotel-entry';
-    block.innerHTML = `
-      <div class="hotel-entry-head">
-        <input type="text" data-hk="name" value="${esc(hotel.name)}" placeholder="Hotel name">
-        <button class="hotel-remove-btn" type="button">Remove Hotel</button>
+  citySections.forEach((sec, sIdx) => {
+    const secCard = document.createElement('div');
+    secCard.className = 'city-sec-card';
+    const badgeClass = sec.city === 'makkah' ? 'makkah' : 'madinah';
+    const badgeIcon = sec.city === 'makkah' ? ICON.kaaba : ICON.mosque;
+    const badgeText = sec.city === 'makkah' ? 'Makkah Section' : 'Madinah Section';
+    secCard.innerHTML = `
+      <div class="city-sec-bar">
+        <span class="city-sec-badge ${badgeClass}">${badgeIcon} ${badgeText}</span>
+        <div class="city-sec-actions">
+          <button type="button" title="Move up" data-act="up">${ICON.up}</button>
+          <button type="button" title="Move down" data-act="down">${ICON.down}</button>
+          <button type="button" class="rm" title="Remove section" data-act="rm">✕</button>
+        </div>
       </div>
-      <div class="booking-head-mak"><span>HCN</span><span>Check-in</span><span>Check-out</span><span>Nts</span><span>Room Type</span><span>Pax</span><span>Rms</span><span>Meal</span><span></span></div>
-      <div class="rows-list"></div>
-      <button class="btn-add">
-        <svg viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-        Add Booking Row
-      </button>`;
-    const nameInp = block.querySelector('[data-hk="name"]');
-    nameInp.addEventListener('input', () => { hotel.name = nameInp.value; renderHotelsPreview(cityKey); refreshQR(); });
+      <div class="sec-hotels"></div>
+      <button class="btn-add add-hotel-btn" style="margin-top:4px;">${ICON.plus} Add Hotel in this section</button>`;
+    const hotelsWrap = secCard.querySelector('.sec-hotels');
 
-    block.querySelector('.hotel-remove-btn').addEventListener('click', () => {
-      hotels.splice(hIdx, 1);
-      renderHotelsEditor(hotels, containerId, cityKey);
-      renderHotelsPreview(cityKey); refreshQR();
+    sec.hotels.forEach((hotel, hIdx) => {
+      const block = document.createElement('div');
+      block.className = 'hotel-entry';
+      block.innerHTML = `
+        <div class="hotel-entry-head">
+          <input type="text" data-hk="name" value="${esc(hotel.name)}" placeholder="Hotel name">
+          <button class="hotel-remove-btn" type="button">Remove Hotel</button>
+        </div>
+        <div class="booking-head-mak"><span>HCN</span><span>Check-in</span><span>Check-out</span><span>Nts</span><span>Room Type</span><span>Pax</span><span>Rms</span><span>Meal</span><span></span></div>
+        <div class="rows-list"></div>
+        <button class="btn-add">${ICON.plus} Add Booking Row</button>`;
+      const nameInp = block.querySelector('[data-hk="name"]');
+      nameInp.addEventListener('input', () => { hotel.name = nameInp.value; renderHotelSectionsPreview(); refreshQR(); });
+
+      block.querySelector('.hotel-remove-btn').addEventListener('click', () => {
+        sec.hotels.splice(hIdx, 1);
+        renderHotelSectionsEditor();
+        renderHotelSectionsPreview(); refreshQR();
+      });
+
+      const rowsListEl = block.querySelector('.rows-list');
+      hotel.rows.forEach((row, rIdx) => {
+        rowsListEl.appendChild(makeHotelBookingRow(row, rIdx, hotel.rows));
+      });
+
+      block.querySelector('.btn-add').addEventListener('click', () => {
+        hotel.rows.push(blankRow());
+        renderHotelSectionsEditor();
+        renderHotelSectionsPreview(); refreshQR();
+      });
+
+      hotelsWrap.appendChild(block);
     });
 
-    const rowsListEl = block.querySelector('.rows-list');
-    hotel.rows.forEach((row, rIdx) => {
-      rowsListEl.appendChild(makeHotelBookingRow(row, rIdx, hotel.rows, hotels, containerId, cityKey));
+    secCard.querySelector('.add-hotel-btn').addEventListener('click', () => {
+      sec.hotels.push({name:'', rows:[blankRow()]});
+      renderHotelSectionsEditor();
+      renderHotelSectionsPreview(); refreshQR();
     });
 
-    block.querySelector('.btn-add').addEventListener('click', () => {
-      hotel.rows.push(blankRow());
-      renderHotelsEditor(hotels, containerId, cityKey);
-      renderHotelsPreview(cityKey); refreshQR();
+    secCard.querySelectorAll('.city-sec-actions button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const act = btn.dataset.act;
+        if (act === 'up' && sIdx > 0) {
+          [citySections[sIdx-1], citySections[sIdx]] = [citySections[sIdx], citySections[sIdx-1]];
+        } else if (act === 'down' && sIdx < citySections.length - 1) {
+          [citySections[sIdx+1], citySections[sIdx]] = [citySections[sIdx], citySections[sIdx+1]];
+        } else if (act === 'rm') {
+          citySections.splice(sIdx, 1);
+        }
+        renderHotelSectionsEditor();
+        renderHotelSectionsPreview(); refreshQR();
+      });
     });
 
-    container.appendChild(block);
+    container.appendChild(secCard);
   });
 }
 
-function renderHotelsPreview(cityKey) {
-  const isMakkah = cityKey === 'makkah';
-  const hotels = isMakkah ? makkahHotels : madinahHotels;
-  const contentEl = $(isMakkah ? 'o-makkah-content' : 'o-madinah-content');
-  const badgeClass = isMakkah ? 'makkah' : 'madinah';
-  const tableClass = isMakkah ? 'v-table' : 'v-table v-table-madinah';
-  contentEl.innerHTML = hotels.map(hotel => `
-    <div class="v-hotel-block">
-      <div style="margin-bottom:6px;"><span class="v-city-badge ${badgeClass}">${esc(hotel.name || 'Hotel Name')}</span></div>
-      <table class="${tableClass}"><thead><tr><th>#</th><th>HCN</th><th>Check-in</th><th>Check-out</th><th>Nights</th><th>Room Type</th><th>Pax</th><th>Rooms</th><th>Meal</th></tr></thead>
-      <tbody>${hotel.rows.map((r,i)=>`<tr><td>${i+1}</td><td class="hcn">${esc(r.hcn)}</td><td>${fmtDate(r.checkin)}</td><td>${fmtDate(r.checkout)}</td><td>${esc(String(r.nights??''))}</td><td>${esc(r.roomType)}</td><td>${esc(String(r.pax??''))}</td><td>${esc(String(r.rooms??''))}</td><td>${esc(r.meal)}</td></tr>`).join('')}</tbody></table>
-    </div>`).join('');
+function renderHotelSectionsPreview() {
+  const wrap = $('o-hotel-sections');
+  wrap.innerHTML = '';
+  citySections.forEach(sec => {
+    if (!sec.hotels.length) return;
+    const isMak = sec.city === 'makkah';
+    const tableClass = isMak ? 'v-table' : 'v-table v-table-madinah';
+    const secTitle = isMak ? 'Makkah Hotel' : 'Madinah Hotel';
+    const icon = isMak ? ICON.kaaba : ICON.mosque;
+    const secDiv = document.createElement('div');
+    secDiv.className = 'o-city-section';
+    secDiv.innerHTML = `<div class="v-sec-head">${icon} ${secTitle}</div>`;
+    sec.hotels.forEach(hotel => {
+      if (!hotel.name && !hotel.rows.some(r => r.hcn || r.checkin)) return;
+      const block = document.createElement('div');
+      block.className = 'v-hotel-block';
+      block.innerHTML = `
+        <div class="v-hotel-name">${esc(hotel.name || 'Hotel Name')}</div>
+        <table class="${tableClass}"><thead><tr><th>#</th><th>HCN</th><th>Check-in</th><th>Check-out</th><th>Nights</th><th>Room Type</th><th>Pax</th><th>Rooms</th><th>Meal</th></tr></thead>
+        <tbody>${hotel.rows.map((r,i)=>`<tr><td>${i+1}</td><td class="hcn">${esc(r.hcn)}</td><td>${fmtDate(r.checkin)}</td><td>${fmtDate(r.checkout)}</td><td>${esc(String(r.nights??''))}</td><td>${esc(r.roomType)}</td><td>${esc(String(r.pax??''))}</td><td>${esc(String(r.rooms??''))}</td><td>${esc(r.meal)}</td></tr>`).join('')}</tbody></table>`;
+      secDiv.appendChild(block);
+    });
+    wrap.appendChild(secDiv);
+  });
 }
 
-$('addMakkahHotel').addEventListener('click', () => {
-  makkahHotels.push({name:'', rows:[blankRow()]});
-  renderHotelsEditor(makkahHotels, 'makkahHotelsList', 'makkah');
-  renderHotelsPreview('makkah'); refreshQR();
+$('addMakkahSec').addEventListener('click', () => {
+  citySections.push({city:'makkah', hotels:[{name:'', rows:[blankRow()]}]});
+  renderHotelSectionsEditor();
+  renderHotelSectionsPreview(); refreshQR();
 });
-$('addMadinahHotel').addEventListener('click', () => {
-  madinahHotels.push({name:'', rows:[blankRow()]});
-  renderHotelsEditor(madinahHotels, 'madinahHotelsList', 'madinah');
-  renderHotelsPreview('madinah'); refreshQR();
+$('addMadinahSec').addEventListener('click', () => {
+  citySections.push({city:'madinah', hotels:[{name:'', rows:[blankRow()]}]});
+  renderHotelSectionsEditor();
+  renderHotelSectionsPreview(); refreshQR();
 });
 
-// ===================== TRANSPORT =====================
 function renderTransport() {
   const list = $('transportList'); list.innerHTML = '';
   transportRows.forEach((t, i) => {
@@ -801,7 +752,6 @@ function renderTransportTable() {
 }
 $('addTransport').addEventListener('click', () => { transportRows.push({route:'',date:'',time:'',type:''}); renderTransport(); renderTransportTable(); refreshQR(); });
 
-// ===================== FLIGHTS =====================
 function makeFlightRow(f, i, arr, listId) {
   const div = document.createElement('div');
   div.className = 'flight-row';
@@ -828,8 +778,8 @@ function renderFlightRows(arr, listId) {
 }
 function flightRowHTML(f) {
   const nextDay = isNextDayArrival(f.depTime, f.arrTime);
-  const arrDateDisp = esc(f.date) + (nextDay ? ' <span style="color:#b8860b;font-weight:700;">+1</span>' : '');
-  return `<tr><td>${esc(f.flight)}</td><td>${esc(f.sector)}</td><td>${esc(f.date)} ${esc(f.depTime)}</td><td>${arrDateDisp} ${esc(f.arrTime)}</td></tr>`;
+  const arrTxt = esc(f.arrTime) + (nextDay ? ' <span style="color:#b08a2e">+1</span>' : '');
+  return `<tr><td>${esc(f.flight)}</td><td>${esc(f.sector)}</td><td>${esc(f.date)} ${esc(f.depTime)}</td><td>${esc(f.date)} ${arrTxt}</td></tr>`;
 }
 function renderFlightTables() {
   const depTbody = $('o-dep-flight-tbody'); depTbody.innerHTML = depFlights.map(flightRowHTML).join('');
@@ -842,7 +792,6 @@ function renderFlightTables() {
 $('addDepFlight').addEventListener('click', () => { depFlights.push({flight:'',date:'',sector:'',depTime:'',arrTime:''}); renderFlightRows(depFlights,'depFlightList'); renderFlightTables(); refreshQR(); });
 $('addRetFlight').addEventListener('click', () => { retFlights.push({flight:'',date:'',sector:'',depTime:'',arrTime:''}); renderFlightRows(retFlights,'retFlightList'); renderFlightTables(); refreshQR(); });
 
-// ===================== TERMS =====================
 function renderTermsEditor() {
   const list = $('termsList'); list.innerHTML = '';
   terms.forEach((t, i) => {
@@ -861,7 +810,6 @@ function renderTermsPreview() {
 }
 $('addTerm').addEventListener('click', () => { terms.push(''); renderTermsEditor(); renderTermsPreview(); });
 
-// ===================== LOGO =====================
 $('logoPick').addEventListener('click', () => $('logoFile').click());
 $('logoFile').addEventListener('change', () => {
   const f = $('logoFile').files[0]; if (!f) return;
@@ -874,7 +822,6 @@ $('logoRemove').addEventListener('click', () => {
   $('logoSlot').innerHTML = `<svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.3"/><circle cx="32" cy="22" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M14 52c0-13 8-19 18-19s18 6 18 19" stroke="currentColor" stroke-width="1.3"/></svg>`;
 });
 
-// ===================== QR =====================
 function currentLink() {
   const base = ($('baseUrl').value || '').trim();
   const file = slug($('vNo').value) + '.html';
@@ -885,23 +832,18 @@ function refreshQR() {
   const link = currentLink();
   $('o-qrLink').textContent = link;
   const box = $('qrPreview'); box.innerHTML = '';
-  try { new QRCode(box, { text: link.split('  (')[0], width: 72, height: 72, colorDark: '#1a5c52', colorLight: '#ffffff' }); } catch(e) {}
+  try { new QRCode(box, { text: link.split('  (')[0], width: 70, height: 70, colorDark: '#1f5c53', colorLight: '#ffffff' }); } catch(e) {}
 }
 $('baseUrl').addEventListener('input', refreshQR);
 
-// ===================== PRINT =====================
 $('printBtn').addEventListener('click', () => window.print());
 
-// ===================== TRACKING PAGE BUILD =====================
 function buildTrackingPageHTML() {
   const data = {
     agencyName: $('agencyName').value, agencyAddress: $('agencyAddress').value,
     phone1: $('phone1').value, phone2: $('phone2').value,
     vDate: fmtDate(vDate.value), vNo: $('vNo').value, fromName: $('fromName').value, status: statusEl.value,
     guestName: $('guestName').value, nationality: $('nationality').value,
-    cityOrder: cityOrder,
-    makkahEnabled: $('makkahEnabled').checked,
-    madinahEnabled: $('madinahEnabled').checked,
     transportEnabled: $('transportEnabled').checked,
     flightEnabled: $('flightEnabled').checked,
     makkahContactEnabled: $('makkahContactEnabled').checked,
@@ -911,8 +853,13 @@ function buildTrackingPageHTML() {
     madinahContactLabel: $('madinahContactLabel').value,
     madinahContactName: $('madinahContactName').value, madinahContactNum: $('madinahContactNum').value,
     closing: $('closing').value, closing2: $('closing2').value,
-    makkahHotels: makkahHotels.map(h => ({ name: h.name, rows: h.rows.map(r => ({...r, checkinF: fmtDate(r.checkin), checkoutF: fmtDate(r.checkout)})) })),
-    madinahHotels: madinahHotels.map(h => ({ name: h.name, rows: h.rows.map(r => ({...r, checkinF: fmtDate(r.checkin), checkoutF: fmtDate(r.checkout)})) })),
+    citySections: citySections.map(sec => ({
+      city: sec.city,
+      hotels: sec.hotels.map(h => ({
+        name: h.name,
+        rows: h.rows.map(r => ({...r, checkinF: fmtDate(r.checkin), checkoutF: fmtDate(r.checkout)}))
+      }))
+    })),
     transportRows: transportRows.map(t => ({...t, dateF: fmtDate(t.date)})),
     depFlights: depFlights, retFlights: retFlights,
     passengers: passengers,
@@ -922,41 +869,54 @@ function buildTrackingPageHTML() {
   const logoHtml = data.logoUrl ? `<img src="${data.logoUrl}" alt="Logo">` : `<svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="29" stroke="currentColor" stroke-width="1.3"/><circle cx="32" cy="22" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M14 52c0-13 8-19 18-19s18 6 18 19" stroke="currentColor" stroke-width="1.3"/></svg>`;
 
   const paxHtml = data.passengers.length ? `
-    <div class="sechead">Passenger &amp; Passport Details</div>
+    <div class="sechead">${ICON.users} Passenger &amp; Passport Details</div>
     <table class="ptable"><thead><tr><th>#</th><th>Name</th><th>Passport No.</th><th>Type</th></tr></thead><tbody>
     ${data.passengers.map((p,i)=>`<tr><td>${i+1}</td><td>${esc(p.name)}</td><td class="ppno">${esc(p.passport)}</td><td>${esc(p.type)}</td></tr>`).join('')}
     </tbody></table>` : '';
 
-  function hotelsBlockHtml(hotels, enabled, sectionTitle, segClass, badgeClass, headColor) {
-    if (!enabled || !hotels.length) return '';
-    return `
-    <div class="sechead">${sectionTitle}</div>
-    ${hotels.map(hotel => `
-      <div style="font-weight:700;color:${headColor};font-size:.85rem;margin:10px 0 6px;">${esc(hotel.name || 'Hotel')}</div>
-      ${hotel.rows.map(r=>`<div class="seg ${segClass}"><div class="seg-top"><span class="seg-hotel">HCN ${esc(r.hcn)}</span><span class="seg-city ${badgeClass}">${esc(r.roomType||'')}</span></div><div class="seg-rows"><span>Check-in <b>${esc(r.checkinF)}</b></span><span>Check-out <b>${esc(r.checkoutF)}</b></span><span>Nights <b>${esc(String(r.nights??''))}</b></span><span>Pax <b>${esc(String(r.pax??''))}</b></span><span>Rooms <b>${esc(String(r.rooms??''))}</b></span><span>Meal <b>${esc(r.meal)}</b></span></div></div>`).join('')}
-    `).join('')}`;
-  }
-
-  const makkahHtml = hotelsBlockHtml(data.makkahHotels, data.makkahEnabled, `🕋 Makkah Hotel${data.makkahHotels.length>1?'s':''}`, '', 'mak', '#1a5c52');
-  const madinahHtml = hotelsBlockHtml(data.madinahHotels, data.madinahEnabled, `🕌 Madinah Hotel${data.madinahHotels.length>1?'s':''}`, 'mad', 'mad-c', '#7a5010');
-  const hotelSectionsHtml = data.cityOrder === 'madinah-first' ? (madinahHtml + makkahHtml) : (makkahHtml + madinahHtml);
+  const hotelSectionsHtml = data.citySections.map(sec => {
+    if (!sec.hotels.length) return '';
+    const isMak = sec.city === 'makkah';
+    const title = isMak ? `${ICON.kaaba} Makkah Hotel` : `${ICON.mosque} Madinah Hotel`;
+    const badge = isMak ? 'mak' : 'mad-c';
+    const segClass = isMak ? '' : 'mad';
+    const headColor = isMak ? '#1f5c53' : '#7a5a12';
+    const hotelsHtml = sec.hotels.map(hotel => {
+      if (!hotel.name && !hotel.rows.some(r => r.hcn)) return '';
+      const rowsHtml = hotel.rows.map(r => `
+        <div class="seg ${segClass}">
+          <div class="seg-top"><span class="seg-hotel">HCN ${esc(r.hcn)}</span><span class="seg-city ${badge}">${esc(r.roomType||'')}</span></div>
+          <div class="seg-rows">
+            <span>Check-in <b>${esc(r.checkinF)}</b></span>
+            <span>Check-out <b>${esc(r.checkoutF)}</b></span>
+            <span>Nights <b>${esc(String(r.nights??''))}</b></span>
+            <span>Pax <b>${esc(String(r.pax??''))}</b></span>
+            <span>Rooms <b>${esc(String(r.rooms??''))}</b></span>
+            <span>Meal <b>${esc(r.meal)}</b></span>
+          </div>
+        </div>`).join('');
+      return `<div class="hotel-title" style="color:${headColor}">${esc(hotel.name || 'Hotel')}</div>${rowsHtml}`;
+    }).join('');
+    return `<div class="sechead">${title}</div>${hotelsHtml}`;
+  }).join('');
 
   const transportHtml = data.transportEnabled && data.transportRows.length ? `
-    <div class="sechead">🚌 Transport Details</div>
+    <div class="sechead">${ICON.bus} Transport Details</div>
     ${data.transportRows.map((t,i)=>`<div class="seg trn"><div class="seg-top"><span class="seg-hotel">${i+1}. ${esc(t.route)}</span><span class="seg-city trn-c">${esc(t.type)}</span></div><div class="seg-rows"><span>Date <b>${esc(t.dateF)}</b></span><span>Time <b>${esc(t.time)}</b></span></div></div>`).join('')}` : '';
 
   function trackFlightRowHTML(f) {
     const nextDay = isNextDayArrival(f.depTime, f.arrTime);
-    const arrDateDisp = esc(f.date) + (nextDay ? ' <b style="color:#c9a227">+1</b>' : '');
-    return `<tr><td>${esc(f.flight)}</td><td>${esc(f.sector)}</td><td>${esc(f.date)} ${esc(f.depTime)}</td><td>${arrDateDisp} ${esc(f.arrTime)}</td></tr>`;
+    const depTxt = esc(f.date) + ' ' + esc(f.depTime);
+    const arrTxt = esc(f.date) + ' ' + esc(f.arrTime) + (nextDay ? ' <span class="plus1">+1</span>' : '');
+    return `<tr><td>${esc(f.flight)}</td><td>${esc(f.sector)}</td><td>${depTxt}</td><td>${arrTxt}</td></tr>`;
   }
   const depRows = data.depFlights.map(trackFlightRowHTML).join('');
   const retRows = data.retFlights.map(trackFlightRowHTML).join('');
   const flightHtml = data.flightEnabled && (data.depFlights.length || data.retFlights.length) ? `
-    <div class="sechead">✈️ Flight Details</div>
+    <div class="sechead">${ICON.plane} Flight Details</div>
     <div class="flight-wrap">
-      ${data.depFlights.length ? `<div class="flight-block"><div class="flabel">Departure</div><table class="ftable"><thead><tr><th>Flight</th><th>Sector</th><th>Departure</th><th>Arrival</th></tr></thead><tbody>${depRows}</tbody></table></div>` : ''}
-      ${data.retFlights.length ? `<div class="flight-block"><div class="flabel">Return</div><table class="ftable"><thead><tr><th>Flight</th><th>Sector</th><th>Departure</th><th>Arrival</th></tr></thead><tbody>${retRows}</tbody></table></div>` : ''}
+      ${data.depFlights.length ? `<div class="flight-block"><div class="flabel">${ICON.up} <span>Departure</span></div><table class="ftable"><thead><tr><th>Flight</th><th>Sector</th><th>Departure</th><th>Arrival</th></tr></thead><tbody>${depRows}</tbody></table></div>` : ''}
+      ${data.retFlights.length ? `<div class="flight-block"><div class="flabel">${ICON.down} <span>Return</span></div><table class="ftable"><thead><tr><th>Flight</th><th>Sector</th><th>Departure</th><th>Arrival</th></tr></thead><tbody>${retRows}</tbody></table></div>` : ''}
     </div>` : '';
 
   const contactHtml = `
@@ -981,91 +941,116 @@ function buildTrackingPageHTML() {
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Booking — ${esc(data.vNo)} — ${esc(data.agencyName)}</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--green:#0f3d37;--green-mid:#22756a;--green-light:#d6ece9;--gold:#c9a227;--purple:#4a1d8c;--navy:#1a3a7a;--ink:#1a1a1a;--ink-2:#444;--ink-3:#7a8a86;--bg:#faf7ef;--paper:#fff;--border:#e3ddc9}
+:root{--green:#1f5c53;--green-deep:#174a43;--green-soft:#eef5f3;--green-soft2:#f6faf8;--gold:#b08a2e;--ink:#242424;--ink-2:#555;--ink-3:#8a9693;--bg:#f6f3ea;--paper:#fdfcf9;--border:#e6e2d8;--border-soft:#efece3}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;justify-content:center;padding:32px 16px 60px}
-.stub{width:100%;max-width:520px}
-.card{background:var(--paper);border-radius:14px;box-shadow:0 10px 40px rgba(15,61,55,.12);overflow:hidden;border:1px solid var(--border)}
-.head{background:var(--green);color:#fff;padding:24px 24px 20px;text-align:center}
-.crest{width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;margin:0 auto 10px;overflow:hidden}
-.crest svg{width:30px;height:30px;color:#fff}
-.crest img{width:100%;height:100%;object-fit:cover}
-.agency{font-family:'Playfair Display',serif;font-weight:700;font-size:1.1rem}
-.addr{font-size:.72rem;opacity:.78;margin-top:4px;line-height:1.5}
-.status-pill{display:inline-block;margin-top:12px;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:20px;background:var(--gold);color:#3a2c06}
-.body{padding:26px 24px 8px}
-.greet{font-family:'Amiri',serif;color:var(--green);font-size:1.05rem;margin-bottom:4px}
-.lead{font-size:.84rem;color:var(--ink-2);line-height:1.6;margin-bottom:22px}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;justify-content:center;padding:32px 14px 60px}
+.stub{width:100%;max-width:600px}
+.card{background:var(--paper);border-radius:18px;box-shadow:0 14px 48px rgba(31,92,83,.10);overflow:hidden;border:1px solid var(--border)}
+/* ===== NEW HERO HEADER ===== */
+.head{position:relative;background:linear-gradient(160deg,#eaf4f1 0%,#f7faf9 42%,#fbf7ec 100%);padding:30px 26px 0;overflow:hidden;border-bottom:1px solid var(--border-soft)}
+.head::before{content:'';position:absolute;top:-70px;right:-70px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(31,92,83,.09),transparent 70%);pointer-events:none}
+.head::after{content:'';position:absolute;bottom:-90px;left:-60px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,rgba(176,138,46,.09),transparent 70%);pointer-events:none}
+.head-inner{position:relative;z-index:1;display:flex;align-items:center;gap:16px;text-align:left;padding-bottom:20px}
+.crest{width:62px;height:62px;border-radius:50%;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;overflow:hidden;position:relative;box-shadow:0 3px 12px rgba(31,92,83,.10)}
+.crest::after{content:'';position:absolute;inset:-5px;border-radius:50%;border:1px dashed rgba(176,138,46,.5);pointer-events:none}
+.crest svg{width:30px;height:30px;color:var(--green)}
+.crest img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.head-text{flex:1;min-width:0}
+.agency{font-family:'Playfair Display',serif;font-weight:700;font-size:1.12rem;color:var(--green-deep);letter-spacing:.01em;line-height:1.25}
+.addr{font-size:.7rem;color:var(--ink-3);margin-top:5px;line-height:1.6}
+.phones{display:inline-flex;align-items:center;gap:6px;margin-top:7px;font-size:.7rem;font-weight:600;color:var(--green);background:rgba(255,255,255,.75);border:1px solid var(--border-soft);padding:4px 10px;border-radius:20px}
+/* summary strip at bottom of hero */
+.hero-strip{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr 1fr;background:#fff;border:1px solid var(--border-soft);border-radius:12px 12px 0 0;border-bottom:none;box-shadow:0 -2px 10px rgba(31,92,83,.04)}
+.hero-strip-item{padding:11px 14px;text-align:center;border-right:1px solid var(--border-soft)}
+.hero-strip-item:last-child{border-right:none}
+.hs-k{font-size:.54rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
+.hs-v{font-size:.8rem;font-weight:600;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hs-v.status{color:var(--green);font-weight:700;letter-spacing:.03em}
+/* body */
+.body{padding:24px 24px 8px}
+.greet{font-family:'Amiri',serif;color:var(--green);font-size:1.12rem;margin-bottom:6px}
+.lead{font-size:.84rem;color:var(--ink-2);line-height:1.7;margin-bottom:22px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin-bottom:22px}
-.item .k{font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
-.item .v{font-size:.94rem;font-weight:600}
-.sechead{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);margin:22px 0 10px;display:flex;align-items:center;gap:8px}
-.sechead::after{content:'';flex:1;height:1px;background:var(--border)}
-.ptable{width:100%;border-collapse:collapse;margin-bottom:16px;font-size:.8rem}
-.ptable th{background:var(--green);color:#fff;padding:7px 8px;text-align:left;font-size:.65rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.ptable th:first-child{border-radius:6px 0 0 0}.ptable th:last-child{border-radius:0 6px 0 0}
-.ptable td{padding:7px 8px;border-bottom:1px solid var(--border);color:var(--ink-2)}
-.ptable tr:nth-child(even) td{background:#f7f4ea}
-.ppno{font-family:monospace;font-weight:700;color:var(--ink);letter-spacing:.05em}
-.seg{background:#f7f4ea;border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin-bottom:10px}
-.seg.mad{background:#fdf6e8;border-color:#e8d8b0}
-.seg.trn{background:#eef0f8;border-color:#c5cae8}
+.item .k{font-size:.56rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
+.item .v{font-size:.94rem;font-weight:600;line-height:1.3}
+.sechead{display:flex;align-items:center;gap:8px;font-size:.64rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:24px 0 12px}
+.sechead .ic{width:15px;height:15px;color:var(--gold);flex-shrink:0}
+.sechead::after{content:'';flex:1;height:1px;background:var(--border-soft)}
+.hotel-title{font-family:'Poppins',sans-serif;font-weight:600;font-size:.98rem;margin:14px 0 10px;letter-spacing:.01em}
+.ptable{width:100%;border-collapse:collapse;margin-bottom:16px;font-size:.8rem;border:1px solid var(--border-soft);border-radius:10px;overflow:hidden}
+.ptable th{background:var(--green-soft2);color:var(--green);padding:9px 10px;text-align:left;font-size:.6rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;border-bottom:1px solid var(--border)}
+.ptable td{padding:9px 10px;border-bottom:1px solid var(--border-soft);color:var(--ink-2)}
+.ptable tr:last-child td{border-bottom:none}
+.ptable tr:nth-child(even) td{background:#fcfbf7}
+.ppno{font-family:monospace;font-weight:600;color:var(--ink);letter-spacing:.05em}
+.seg{background:#fff;border:1px solid var(--border);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.seg.mad{background:#fffdf7;border-color:#efe4c8}
+.seg.trn{background:#fafbfe;border-color:#e0e4f0}
 .seg-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;flex-wrap:wrap;gap:6px}
 .seg-hotel{font-weight:600;font-size:.92rem}
-.seg-city{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:10px}
-.seg-city.mak{background:#d6ece9;color:#1a5c52}
-.seg-city.mad-c{background:#fdf0d6;color:#7a5010}
-.seg-city.trn-c{background:#dde2f5;color:#2c3e6b}
-.seg-rows{display:flex;gap:16px;flex-wrap:wrap;font-size:.78rem;color:var(--ink-2)}
+.seg-city{font-size:.64rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;padding:3px 10px;border-radius:10px}
+.seg-city.mak{background:#e6f2ef;color:#1f5c53}
+.seg-city.mad-c{background:#f9f1dd;color:#7a5a12}
+.seg-city.trn-c{background:#eef0f7;color:#33406b}
+.seg-rows{display:flex;gap:16px;flex-wrap:wrap;font-size:.76rem;color:var(--ink-2)}
 .seg-rows b{color:var(--ink);font-weight:600}
-/* Flight styling - simple table */
-.flight-wrap{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:16px}
-.flight-block{border:1.5px solid var(--ink);border-radius:6px;overflow:hidden}
-.flabel{font-size:.8rem;font-weight:700;text-align:center;padding:8px;background:#f0f0f0;border-bottom:1.5px solid var(--ink)}
-.ftable{width:100%;border-collapse:collapse;font-size:.76rem}
-.ftable th{padding:7px 9px;text-align:left;font-weight:700;border-bottom:1.5px solid var(--ink);border-right:1px solid #ccc}
-.ftable th:last-child{border-right:none}
-.ftable td{padding:7px 9px;border-right:1px solid #ccc;font-family:monospace;font-weight:600;color:var(--ink)}
-.ftable td:last-child{border-right:none}
-.ftable tr+tr td{border-top:1px solid #e3e3e3}
-@media(min-width:481px){.flight-wrap{grid-template-columns:1fr 1fr}}
-/* Contact */
+.flight-wrap{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:16px}
+.flight-block{border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#fff}
+.flabel{display:flex;align-items:center;justify-content:center;gap:6px;font-size:.78rem;font-weight:600;text-align:center;padding:8px;background:var(--green-soft2);color:var(--green);border-bottom:1px solid var(--border)}
+.flabel .ic{width:13px;height:13px;flex-shrink:0}
+.ftable{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.72rem}
+.ftable th{padding:6px 6px;text-align:left;font-weight:600;font-size:.56rem;letter-spacing:.04em;text-transform:uppercase;border-bottom:1px solid var(--border);color:var(--ink-3);background:#fcfbf7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ftable td{padding:7px 6px;font-weight:600;color:var(--ink);font-size:.72rem;border-top:1px solid var(--border-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ftable tr:first-child td{border-top:none}
+.ftable th:nth-child(1),.ftable td:nth-child(1){width:22%}
+.ftable th:nth-child(2),.ftable td:nth-child(2){width:22%}
+.ftable th:nth-child(3),.ftable td:nth-child(3){width:28%}
+.ftable th:nth-child(4),.ftable td:nth-child(4){width:28%}
+.plus1{color:#b08a2e;font-weight:700}
+@media(min-width:520px){.flight-wrap{grid-template-columns:1fr}}
 .contact-dual{display:grid;grid-template-columns:1fr;gap:10px;margin:18px 0}
-.contact-card{border-radius:10px;padding:12px 16px}
-.mak-card{background:var(--green-light)}
-.mad-card{background:#fdf0d6}
-.c-lbl{font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
-.c-name{font-size:.88rem;font-weight:700;color:var(--green);margin-bottom:2px}
-.mad-card .c-name{color:#7a5010}
+.contact-card{border-radius:12px;padding:12px 16px;border:1px solid var(--border-soft)}
+.mak-card{background:var(--green-soft2)}
+.mad-card{background:#fbf5e6;border-color:#f0e4c6}
+.c-lbl{font-size:.56rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:3px}
+.c-name{font-size:.86rem;font-weight:600;color:var(--green);margin-bottom:1px}
+.mad-card .c-name{color:#7a5a12}
 .c-num{font-size:.96rem;font-weight:700;color:var(--green)}
-.mad-card .c-num{color:#7a5010}
+.mad-card .c-num{color:#7a5a12}
 .terms{padding-left:18px;margin-bottom:6px}
-.terms li{font-size:.76rem;color:var(--ink-2);line-height:1.6;margin-bottom:5px}
-.foot{padding:18px 24px 24px;text-align:center}
-.foot .closing{font-family:'Playfair Display',serif;font-style:italic;color:var(--ink-2);font-size:.88rem}
-.foot .closing2{font-size:.78rem;color:var(--ink-3);margin-top:4px;font-style:italic}
-.verify{margin-top:18px;font-size:.68rem;color:var(--ink-3);letter-spacing:.03em}
+.terms li{font-size:.76rem;color:var(--ink-2);line-height:1.7;margin-bottom:5px}
+.foot{padding:18px 24px 26px;text-align:center;border-top:1px solid var(--border-soft);margin-top:8px}
+.foot .closing{font-family:'Playfair Display',serif;font-style:italic;color:var(--ink-2);font-size:.9rem}
+.foot .closing2{font-size:.76rem;color:var(--ink-3);margin-top:5px;font-style:italic}
+.verify{margin-top:16px;font-size:.64rem;color:var(--ink-3);letter-spacing:.04em}
 .verify b{color:var(--green)}
-@media(max-width:480px){.grid{grid-template-columns:1fr}.seg-rows{gap:10px}.ptable{font-size:.72rem}.flight-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.seg-rows{gap:10px}.ptable{font-size:.72rem}.ftable{font-size:.68rem}.ftable th,.ftable td{padding:6px 5px}.contact-dual{grid-template-columns:1fr}.head-inner{flex-direction:column;text-align:center}.hero-strip{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="stub">
   <div class="card">
     <div class="head">
-      <div class="crest">${logoHtml}</div>
-      <div class="agency">${esc(data.agencyName)}</div>
-      <div class="addr">${esc(data.agencyAddress)}<br>${esc(data.phone1)} · ${esc(data.phone2)}</div>
-      <div class="status-pill">${esc(data.status)}</div>
+      <div class="head-inner">
+        <div class="crest">${logoHtml}</div>
+        <div class="head-text">
+          <div class="agency">${esc(data.agencyName)}</div>
+          <div class="addr">${esc(data.agencyAddress)}</div>
+          <div class="phones">${esc(data.phone1)} · ${esc(data.phone2)}</div>
+        </div>
+      </div>
+      <div class="hero-strip">
+        <div class="hero-strip-item"><div class="hs-k">Voucher No.</div><div class="hs-v">${esc(data.vNo)}</div></div>
+        <div class="hero-strip-item"><div class="hs-k">Date Issued</div><div class="hs-v">${esc(data.vDate)}</div></div>
+        <div class="hero-strip-item"><div class="hs-k">Status</div><div class="hs-v status">${esc(data.status)}</div></div>
+      </div>
     </div>
     <div class="body">
       <div class="greet">السلام علیکم</div>
       <div class="lead">Here are your confirmed booking details from <b>${esc(data.fromName)}</b>. Keep this page for your records.</div>
       <div class="grid">
-        <div class="item"><div class="k">Voucher No.</div><div class="v">${esc(data.vNo)}</div></div>
-        <div class="item"><div class="k">Date Issued</div><div class="v">${esc(data.vDate)}</div></div>
         <div class="item"><div class="k">Guest Name</div><div class="v">${esc(data.guestName)}</div></div>
         <div class="item"><div class="k">Nationality</div><div class="v">${esc(data.nationality)}</div></div>
       </div>
@@ -1098,13 +1083,13 @@ $('downloadTrackBtn').addEventListener('click', () => {
   URL.revokeObjectURL(url);
 });
 
-// ===================== NEW VOUCHER =====================
 $('newBtn').addEventListener('click', () => {
   if (!confirm('New voucher? Current data will be cleared.')) return;
   $('agencyName').value = 'KARWAN E MARHABA TRAVEL & TOURS';
   $('agencyAddress').value = 'Near Kanzul Eiman Masjid, Dhak Road, Sukkur';
   $('phone1').value = '071-5620922'; $('phone2').value = '0315-3470898';
   $('fromName').value = 'Karwan e Marhaba';
+  $('vHeading').value = 'Guest Voucher';
   $('vNo').value = ''; $('guestName').value = ''; $('nationality').value = 'Pakistan';
   $('makkahContactLabel').value = 'Contact (Makkah Staff Only)';
   $('makkahContactName').value = ''; $('makkahContactNum').value = '';
@@ -1112,23 +1097,17 @@ $('newBtn').addEventListener('click', () => {
   $('madinahContactName').value = ''; $('madinahContactNum').value = '';
   $('closing').value = 'Thank You and Best Regards'; $('closing2').value = '';
   $('status').value = 'Confirmed'; $('status').dispatchEvent(new Event('change'));
-  $('makkahEnabled').checked = true; $('makkahEnabled').dispatchEvent(new Event('change'));
-  $('madinahEnabled').checked = false; $('madinahEnabled').dispatchEvent(new Event('change'));
   $('transportEnabled').checked = false; $('transportEnabled').dispatchEvent(new Event('change'));
   $('flightEnabled').checked = false; $('flightEnabled').dispatchEvent(new Event('change'));
   $('makkahContactEnabled').checked = true; $('makkahContactEnabled').dispatchEvent(new Event('change'));
   $('madinahContactEnabled').checked = false; $('madinahContactEnabled').dispatchEvent(new Event('change'));
-  $('cityOrder').value = 'makkah-first'; cityOrder = 'makkah-first'; applySectionOrder();
-  makkahHotels = [{name:'', rows:[blankRow()]}];
-  madinahHotels = []; transportRows = []; depFlights = []; retFlights = [];
+  citySections = [{city:'makkah', hotels:[{name:'', rows:[blankRow()]}]}];
+  transportRows = []; depFlights = []; retFlights = [];
   passengers = [{name:'',passport:'',type:'Adult'}];
   terms = ['KSA hotel standard check-in / check-out times: Check-in 16:00, Check-out 12:00 (Noon).'];
   binds.forEach(([i]) => { const el = $(i); if(el) el.dispatchEvent(new Event('input')); });
   renderPax(); renderPaxTable();
-  renderHotelsEditor(makkahHotels, 'makkahHotelsList', 'makkah');
-  renderHotelsPreview('makkah');
-  renderHotelsEditor(madinahHotels, 'madinahHotelsList', 'madinah');
-  renderHotelsPreview('madinah');
+  renderHotelSectionsEditor(); renderHotelSectionsPreview();
   renderTransport(); renderTransportTable();
   renderFlightRows(depFlights,'depFlightList');
   renderFlightRows(retFlights,'retFlightList');
@@ -1137,18 +1116,13 @@ $('newBtn').addEventListener('click', () => {
   refreshQR();
 });
 
-// ===================== INIT =====================
 renderPax(); renderPaxTable();
-renderHotelsEditor(makkahHotels, 'makkahHotelsList', 'makkah');
-renderHotelsPreview('makkah');
-renderHotelsEditor(madinahHotels, 'madinahHotelsList', 'madinah');
-renderHotelsPreview('madinah');
+renderHotelSectionsEditor(); renderHotelSectionsPreview();
 renderTransport(); renderTransportTable();
 renderFlightRows(depFlights,'depFlightList');
 renderFlightRows(retFlights,'retFlightList');
 renderFlightTables();
 renderTermsEditor(); renderTermsPreview();
-applySectionOrder();
 refreshQR();
 </script>
 </body>
